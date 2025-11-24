@@ -56,6 +56,7 @@ public class Ventana {
                     inventario.addProduct(producto);
                     JOptionPane.showMessageDialog(null, "Producto agregado.");
                     fillJlist(lstProductos);
+                    fillJlist(listOrdenar);
                 } else {
                     JOptionPane.showMessageDialog(null, "Ese ID ya existe.");
                 }
